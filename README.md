@@ -157,7 +157,7 @@ dukaandost-ai/
 
 ## 🔗 Project Links
 
-- **GitHub:** Add repository URL
+- **GitHub:** (https://github.com/sudhanshurajbarnwal/DukaanDost-AI)
 - **Live Demo:** To be added
 - **Demo Video:** To be added
 
