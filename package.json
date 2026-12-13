@@ -1,0 +1,25 @@
+{
+  "name": "dukaandost-ai",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "DukaanDost AI — Single-platform React + Express + Supabase + Gemini application",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev:client": "npm --prefix client run dev",
+    "dev:server": "npm --prefix server run dev",
+    "build": "npm --prefix client run build",
+    "test": "npm --prefix server test"
+  },
+  "dependencies": {
+    "@google/genai": "^3.9.0",
+    "@supabase/supabase-js": "^2.120.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^8.7.6",
+    "zod": "^4.6.7"
+  }
+}
